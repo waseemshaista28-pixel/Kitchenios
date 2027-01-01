@@ -1,0 +1,15 @@
+{
+  "name": "KitchenOS",
+  "short_name": "KitchenOS",
+  "description": "Orders, kitchen display, billing, and Gemini AI in one restaurant workspace.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#06281d",
+  "theme_color": "#0f5b45",
+  "icons": [
+    {"src": "1798795446939.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "1798795449554.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
